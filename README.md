@@ -1,4 +1,8 @@
 # Transects
+
+[![DOI](https://zenodo.org/badge/1088743320.svg)](https://doi.org/10.5281/zenodo.17513045)
+
+
 ## Overview
 Transects is a Python-based tool designed to generate a series of transects using Gaussian error propagation techniques.
 It aggregates values across specified Marine Isotope Stage (MIS) intervals, providing a robust framework for analyzing 
