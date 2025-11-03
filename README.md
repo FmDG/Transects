@@ -31,10 +31,10 @@ To run the program, execute the main.py script:
 Make sure your input data is correctly formatted and located in the expected directory (details can be found in the script or accompanying documentation).
 ## File Structure
 transects/
-├── main.py               # Entry point for running the analysis
-├── data/                 # Directory for input data files
-├── methods/              # Directory for analysis files
-└── README.md             # Project documentation
+- main.py               # Entry point for running the analysis
+- data/                 # Directory for input data files
+- methods/              # Directory for analysis files
+- README.md             # Project documentation
 
 # Notes
 
